@@ -1,6 +1,6 @@
 ---
 title: "Junhyung Park"
-subtitle: "Postdoctoral researcher, Technical University of Munich"
+subtitle: "Technical University of Munich"
 image: "images/profile.png"
 aliases:
   - about.html
