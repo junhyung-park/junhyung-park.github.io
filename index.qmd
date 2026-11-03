@@ -12,10 +12,6 @@ about:
       href: https://scholar.google.com/citations?user=rMBiq2oAAAAJ&hl=en
     - icon: linkedin
       href: https://www.linkedin.com/in/junhyung-park-5886ba134/
-    - icon: medium
-      href: https://medium.com/@junhyung-park
-    - icon: envelope
-      href: mailto:junhyung.park@tum.de
 ---
 
 ### About
@@ -36,15 +32,13 @@ I recently gave a tutorial at [UAI 2026](https://www.auai.org/uai2026/tutorials)
 
 ### Education
 
-* Ph.D in Machine Learning, Nov 2019 - Jul 2024, *Max Planck Institute for Intelligent Systems, Tübingen, Germany* <br>
+* Ph.D in Machine Learning, 2019 - 2024, *Max Planck Institute for Intelligent Systems, Tübingen, Germany* <br>
 Supervised by [Krikamol Muandet](https://www.krikamol.org/) and [Bernhard Schölkopf](https://is.mpg.de/~bs)
 
-* MSc. in Statistics, Sep 2017 - Aug 2019, *ETH Zürich, Switzerland* <br>
+* MSc. in Statistics, 2017 - 2019, *ETH Zürich, Switzerland* <br>
 Thesis supervised by [Sara van de Geer](https://stat.ethz.ch/~vsara/)
 
-* MMath. in Mathematics (Part III), Oct 2015 - Jun 2016, *Trinity College, University of Cambridge, UK*
-
-* BA. in Mathematics, Oct 2012 - Jun 2015, *Trinity College, University of Cambridge, UK*
+* BA. and MMath. (Part III) in Mathematics (Part III), 2012 - 2016, *Trinity College, University of Cambridge, UK*
 
 ### Experience
 
