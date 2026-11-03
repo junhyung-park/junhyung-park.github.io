@@ -1,0 +1,50 @@
+project:
+  type: website
+  render:
+    - "index.qmd"
+    - "publications.qmd"
+    - "talks.qmd"
+    - "translations.qmd"
+    - "404.qmd"
+  resources:
+    - "files/"
+
+website:
+  title: "Junhyung Park"
+  description: "DFG Walter Benjamin postdoctoral researcher in the chair of Mathematical Statistics, Technical University of Munich."
+  open-graph:
+    title: "Junhyung Park"
+    description: "DFG Walter Benjamin postdoctoral researcher in the chair of Mathematical Statistics, Technical University of Munich."
+    image: images/profile.png
+  site-url: "https://junhyung-park.github.io"
+  favicon: images/favicon.png
+  search:
+    location: navbar
+    type: overlay
+  back-to-top-navigation: false
+  navbar:
+    right:
+      - text: "Publications"
+        href: publications.qmd
+      - text: "Talks"
+        href: talks.qmd
+      - text: "Translations"
+        href: translations.qmd
+      - text: "CV"
+        href: files/cv_jun.pdf
+  page-footer:
+    left:
+      - text: 'Site template by L. Mareis, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>'
+    center:
+      - text: "junhyung.park (at) tum.de"
+    right:
+      - text: "© 2026 Junhyung Park"
+
+format:
+  html:
+    theme: [default, css/theme.scss]
+    anchor-sections: true
+    smooth-scroll: true
+    link-external-newwindow: true
+    link-external-icon: false
+    include-in-header: "_includes/header.html"

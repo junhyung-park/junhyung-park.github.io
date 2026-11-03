@@ -1,0 +1,112 @@
+---
+title: "Talks"
+format: html
+---
+<style>
+h4 a {
+  display: none !important;
+}
+</style>
+
+#### University of Potsdam (November 2026)
+Causal Spaces
+
+#### Technical University of Hamburg (November 2026)
+Causal Spaces
+
+#### UAI Tutorial (August 2026)
+Causal Spaces: A Mathematical Axiomatisation of Causality
+
+#### University Paris-Saclay (June 2026)
+Causal spaces
+
+#### University of Manchester (June 2026)
+Causal spaces
+
+#### University of Oxford (June 2026)
+Causal spaces
+
+#### University College London (June 2026)
+Targeted interventions in causal spaces
+
+#### Inria Montpellier (June 2026)
+Targeted interventions in causal spaces
+
+#### Amsterdam Causality Meeting (June 2026)
+Causal spaces
+
+#### Yonsei University (May 2026)
+Causal spaces
+
+#### University College London, Gatsby Unit and Ellis Unit UCL (November 2025)
+Causal and Counterfactual Spaces
+
+#### Helmholtz Munich (October 2025)
+Causal and Counterfactual Spaces
+
+#### Symposium on Mathematical Foundations of Trustworthy Learning (October 2025)
+Causal Spaces: A Measure-Theoretic Axiomatisation of Causality
+
+#### ETH Zurich (October 2025)
+Counterfactual Spaces
+
+#### Technical University of Munich (July 2025)
+Causal Spaces: A Measure-Theoretic Axiomatisation of Causality
+
+#### Max Planck Institute for Intelligent Systems, Tübingen (July 2025)
+Causal and Counterfactual Spaces
+
+#### German Research Centre for Artificial Intelligence (June 2025)
+Causal Spaces: A Measure-Theoretic Axiomatisation of Causality
+
+#### Seoul National University, Graduate School of Data Science (April 2025)
+Causal Spaces: A Measure-Theoretic Axiomatisation of Causality
+
+#### Seoul National University, Department of Statistics (April 2025)
+Causal Spaces: A Measure-Theoretic Axiomatisation of Causality
+
+#### Korea University (January 2025)
+Causal Spaces: A Measure-Theoretic Axiomatisation of Causality
+
+#### Korean Institute for Advanced Study (KIAS) (January 2025)
+Causal Spaces: A Measure-Theoretic Axiomatisation of Causality
+
+#### University of Pisa (November 2024)
+Causal Spaces: A Measure-Theoretic Axiomatisation of Causality
+
+#### Seminar for Statistics, ETH Zürich (October 2024)
+Causal Spaces: A Measure-Theoretic Axiomatisation of Causality
+
+#### University of Copenhagen (August 2024)
+Causal Spaces: A Measure-Theoretic Axiomatisation of Causality
+
+#### SML Group, ETH Zürich (February 2024)
+Causal Spaces: A Measure-Theoretic Axiomatisation of Causality
+
+#### Leipzig University (November 2023)
+Causal Spaces: A Measure-Theoretic Axiomatisation of Causality
+
+#### Stanford University (October 2023)
+Causal Spaces: A Measure-Theoretic Axiomatisation of Causality
+
+#### Colloquium on "Fundamental Challenges in Causality", Grenoble, France (May 2023)
+Towards a Measure-Theoretic Axiomatisation of Causality
+
+#### Colloquium on "When Causal Inference Meets Statistical Analysis", Paris, France (April 2023)
+Towards a Measure-Theoretic Axiomatisation of Causality
+
+#### Workshop on Causal Representation Learning, Tübingen, Germany (April 2023)
+Towards a Measure-Theoretic Axiomatisation of Causality
+
+#### CISPA -- Helmholtz Center for Information Security, Saarbrücken, Germany (March 2023)
+Towards a Measure-Theoretic Axiomatisation of Causality
+
+#### ELISE Theory Workshop on Machine Learning Fundamentals, Antibes, France (September 2022)
+Kernel Conditional Mean Embeddings and Empirical Process Theory for Vector-Valued Functions
+
+#### Cornell University (March 2022)
+Distributional Treatment Effect with Kernels
+
+#### Petnica Summer Institute for Machine Learning (Microsoft Belgrade) (July 2020)
+Kernel Methods in Machine Learning
+

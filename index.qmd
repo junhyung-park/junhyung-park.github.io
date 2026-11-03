@@ -1,0 +1,63 @@
+---
+title: "Junhyung Park"
+subtitle: "Postdoctoral researcher, Technical University of Munich"
+image: "images/profile.png"
+aliases:
+  - about.html
+  - cv.html
+about:
+  template: trestles
+  links:
+    - text: '<i class="ai ai-google-scholar fa-lg"></i>'
+      href: https://scholar.google.com/citations?user=rMBiq2oAAAAJ&hl=en
+    - icon: linkedin
+      href: https://www.linkedin.com/in/junhyung-park-5886ba134/
+    - icon: medium
+      href: https://medium.com/@junhyung-park
+    - icon: envelope
+      href: mailto:junhyung.park@tum.de
+---
+
+### About
+
+I am a DFG Walter Benjamin postdoctoral researcher with [Mathias Drton](https://www.professoren.tum.de/en/drton-mathias) in the chair of Mathematical Statistics, Technical University of Munich. I also have a guest contract at Helmholtz Munich in the group of [Niki Kilbertus](https://sites.google.com/view/nikikilbertus/home).
+
+Previously, I was a postdoctoral researcher in the [Statistical Machine Learning](https://sml.inf.ethz.ch/) group at ETH Zürich with [Fanny Yang](https://sml.inf.ethz.ch/group/fannyy/). I received my PhD at the [Empirical Inference Department](https://ei.is.mpg.de/), Max Planck Institute for Intelligent Systems, Tübingen, Germany, supervised by [Krikamol Muandet](https://krikamol.org) and [Bernhard Schölkopf](https://is.mpg.de/~bs). Before that, I obtained my MSc Statistics at ETH Zürich, supervised by [Sara van de Geer](https://people.math.ethz.ch/~vsara/), and BA and MMath (Part III) in Mathematics at the University of Cambridge.
+
+I recently gave a tutorial at [UAI 2026](https://www.auai.org/uai2026/tutorials) ([slides](files/uai2026.pdf)). The accompanying text is [here](files/primer.pdf). The title of the tutorial was "Causal spaces: A mathematical axiomatisation of causality".
+
+[Curriculum Vitae](files/cv_jun.pdf)
+
+### Interests
+
+* Foundations of causality, with a focus on its [measure-theoretic axiomatisation](https://arxiv.org/abs/2305.17139)
+
+* Statistical learning theory
+
+### Education
+
+* Ph.D in Machine Learning, Nov 2019 - Jul 2024, *Max Planck Institute for Intelligent Systems, Tübingen, Germany* <br>
+Supervised by [Krikamol Muandet](https://www.krikamol.org/) and [Bernhard Schölkopf](https://is.mpg.de/~bs)
+
+* MSc. in Statistics, Sep 2017 - Aug 2019, *ETH Zürich, Switzerland* <br>
+Thesis supervised by [Sara van de Geer](https://stat.ethz.ch/~vsara/)
+
+* MMath. in Mathematics (Part III), Oct 2015 - Jun 2016, *Trinity College, University of Cambridge, UK*
+
+* BA. in Mathematics, Oct 2012 - Jun 2015, *Trinity College, University of Cambridge, UK*
+
+### Experience
+
+* DFG Walter Benjamin Post-Doctoral Researcher, Oct 2026 - , *Technical University of Munich, Germany* <br>
+Supervised by [Mathias Drton](https://www.math.cit.tum.de/math/personen/professuren/drton-mathias/). Guest contract at Helmholtz Munich with [Niki Kilbertus](https://sites.google.com/view/nikikilbertus/home)
+
+* Post-Doctoral Researcher, Oct 2024 - Sep 2026, *[Statistical Machine Learning Group](https://sml.inf.ethz.ch/), ETH Zürich, Switzerland* <br>
+Supervised by [Fanny Yang](https://sml.inf.ethz.ch/group/fannyy/)
+
+* Visiting Scholar, Sep 2024 - Dec 2024, *[Simons Institute for the Theory of Computing](https://simons.berkeley.edu/homepage), UC Berkeley, California, USA* <br>
+[Modern Paradigms in Generalization](https://simons.berkeley.edu/programs/modern-paradigms-generalization) programme
+
+* Applied Scientist Intern, Aug 2023 - Dec 2023, *Amazon Web Services, Santa Clara, California, USA* <br>
+Supervised by [Shiva Kasiviswanathan](https://www.shivakasiviswanathan.com/index.html) and [Patrick Blöbaum](https://www.amazon.science/author/patrick-bloebaum)
+
+* Junior Researcher, Sep 2016 - Jun 2017, *CalebABC, Seoul, Korea*

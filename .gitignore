@@ -1,2 +1,9 @@
-_site/
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
 
+/.quarto/
+**/*.quarto_ipynb
+.DS_Store
+/_site/
