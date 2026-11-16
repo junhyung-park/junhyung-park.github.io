@@ -8,6 +8,11 @@ h4 a {
 }
 </style>
 
+#### Benign Overfitting of Two-Layer ReLU Networks in Fixed Dimension through Localized Initialization
+**Junhyung Park**, Patrick Blöbaum and Shiva Kasiviswanathan \
+*Submitted* \
+[arXiv](https://arxiv.org/abs/2505.11621)
+
 #### A fine-grained look at causal effects in causal spaces
 **Junhyung Park** and Yuqing Zhou \
 *CLeaR 2026 (oral)* \
